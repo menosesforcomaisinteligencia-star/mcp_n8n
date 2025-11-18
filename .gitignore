@@ -1,0 +1,6 @@
+node_modules/
+n8n/data/
+*.sqlite
+node_modules/
+n8n/data/
+*.sqlite
